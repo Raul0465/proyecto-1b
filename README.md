@@ -4,8 +4,8 @@ Repositorio oficial del equipo para el **Proyecto 1B** de la carrera de Ingenier
 
 ## Integrantes del Equipo
 
-* **Demian Raul Cortes Cruz** — Usuario GitHub: [`Raul0465`](https://github.com/Raul0465)
-* **Io Mejia Perez** — Usuario GitHub: [`260110645-alt`](https://github.com/260110645-alt)
+* **Demian Raul Cortes Cruz** — Usuario GitHub: [`Raul0465`](https://raul0465.github.io/)
+* **Io Mejia Perez** — Usuario GitHub: [`260110645-alt`](https://260110645-alt.github.io/Pag-naa/)
 * **Luis Angel Lopez Mendoza** — Usuario GitHub: [`Lopez-Mendoza`](https://github.com/Lopez-Mendoza)
 
 ## Estructura y Entregables Principales
