@@ -36,7 +36,15 @@
 
         <section id="resultados">
             <h2>4. Análisis de Resultados y Conclusiones</h2>
-            <!-- Espacio reservado para T12 -->
+            
+            <h3>Análisis del Problema 1 (Módulo Financiero de Impuestos)</h3>
+            <p>Tras ejecutar los 10 casos de prueba evaluando distintas combinaciones de precio base y proposiciones lógicas (<em>p</em> y <em>q</em>), se comprobó que las compuertas lógicas en Java (<code>&amp;&amp;</code> para conjunción y <code>^</code> para disyunción exclusiva XOR) clasifican con exactitud las tres políticas fiscales: exención del 0% cuando ambos criterios son verdaderos, tasa reducida del 8% cuando solo uno aplica, y tasa general del 16% cuando ninguno se cumple. Asimismo, las validaciones de entrada previenen errores con montos negativos o valores distintos de 0 y 1.</p>
+
+            <h3>Análisis del Problema 2 (Módulo Geométrico-Vectorial)</h3>
+            <p>Las 10 pruebas realizadas sobre puntos en los cuatro cuadrantes del plano cartesiano, incluyendo coordenadas negativas, decimales y puntos coincidentes, confirmaron el cálculo exacto de los desplazamientos (&Delta;x, &Delta;y) y de la magnitud del vector resultante mediante <code>Math.sqrt</code> y <code>Math.pow</code>, manteniendo una precisión de cuatro decimales en la salida.</p>
+
+            <h3>Conclusión General</h3>
+            <p>La integración de estructuras condicionales y funciones matemáticas en Java permitió resolver ambos problemas de forma confiable. De igual manera, el flujo de trabajo colaborativo en Git y GitHub mediante ramas independientes y revisión por pares (Pull Requests) garantizó un historial ordenado y libre de conflictos entre los integrantes del equipo.</p>
         </section>
     </main>
 
