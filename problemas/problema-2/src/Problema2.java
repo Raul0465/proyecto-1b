@@ -39,8 +39,8 @@ public class Problema2 {
         System.out.println("\n*** RESULTADOS ***");
         System.out.printf("Punto 1: (%.2f, %.2f)%n", x1, y1);
         System.out.printf("Punto 2: (%.2f, %.2f)%n", x2, y2);
-        System.out.printf("Incremento en X (Δx): %.2f%n", increX);
-        System.out.printf("Incremento en Y (Δy): %.2f%n", increY);
+        System.out.printf("Incremento en X (dx): %.2f%n", increX);
+        System.out.printf("Incremento en Y (dy): %.2f%n", increY);
         System.out.printf("La distancia entre los dos puntos / Magnitud del vector es: %.4f%n", distancia);
 
         scanner.close();
