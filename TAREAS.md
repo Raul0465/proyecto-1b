@@ -7,7 +7,7 @@
 | **T03** | Completar título, objetivo y problemática en `index.html`. | `web/planteamiento` | Demian Raul Cortes Cruz | Raul0465 | 260110645-alt | Completado | PR #3 |
 | **T04** | Explicar el proceso de análisis, programación, pruebas y colaboración. | `web/metodologia` | Io Mejia Perez | 260110645-alt | Raul0465 | Completado | PR #4 |
 | **T05** | Agregar tabla de integrantes con nombre, matrícula, correo institucional, foto formal y enlace a la página personal de cada integrante. Subir las fotos. | `web/integrantes` | Io Mejia Perez | 260110645-alt | Raul0465 | Completado | PR #5 |
-| **T06** | Agregar la solución Java del problema 1 con comentarios. Comprobar compilación y ejecución. | `java/problema-1` | Demian Raul Cortes Cruz | Raul0465 | 260110645-alt | Completado | PR #6 |
+| **T06** | Agregar la solución Java del problema 1 con comentarios. Comprobar compilación y ejecución. | `java/problema-1` | Demian Raul Cortes Cruz | Raul0465 | 260110645-alt | Completado | https://github.com/Raul0465/proyecto-1b/tree/main/problemas/problema-1 |
 | **T07** | Completar el README del problema 1, incluido el ejemplo y las instrucciones reales de ejecución. | `docs/problema-1` | Luis Angel Lopez Mendoza | Lopez-Mendoza | 260110645-alt | Completado | PR #7 |
 | **T08** | Calcular y ejecutar diez casos del problema 1; registrar resultados y corregir el programa si corresponde. | `pruebas/problema-1` | Io Mejia Perez | 260110645-alt | Lopez-Mendoza | Completado | PR #8 |
 | **T09** | Agregar la solución Java del problema 2 con comentarios. Comprobar compilación y ejecución. | `java/problema-2` | Demian Raul Cortes Cruz | Raul0465 | Lopez-Mendoza | Completado | PR #9 |
